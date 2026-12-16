@@ -55,4 +55,15 @@ import Playgrounds
     print(actore2.name)
     print(actore1.name)
     
+    struct ActorStruct {
+        var name = "Alan Rickman"
+    }
+    
+    var actore3 = ActorStruct()
+    var actore4 = actore3
+    
+    actore4.name = "Bruce Willis"
+    print(actore4.name)
+    print(actore3.name)
+    
 }
