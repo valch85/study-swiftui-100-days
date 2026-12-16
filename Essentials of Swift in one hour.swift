@@ -27,5 +27,32 @@ import Playgrounds
     novall.work()
     novall.printSummary()
     
+    class Vehicle {
+        let isElectric: Bool
+        
+        init(isElectric: Bool) {
+            self.isElectric = isElectric
+        }
+    }
+    
+    class Car: Vehicle {
+        let isConvertible: Bool
+        
+        init(isElectric: Bool, isConvertible: Bool) {
+            self.isConvertible = isConvertible
+            super.init(isElectric: isElectric)
+        }
+    }
+    
+    class Actor {
+        var name = "Nicolas Cage"
+    }
+    
+    var actore1 = Actor()
+    var actore2 = actore1
+    
+    actore2.name = "Tom Cruise"
+    print(actore2.name)
+    print(actore1.name)
     
 }
